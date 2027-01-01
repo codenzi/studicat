@@ -1,0 +1,10 @@
+document.querySelectorAll('[data-js=studicat-preview]').forEach(r=>{const tr=r.dataset.lang==='tr',X=tr?{
+solve:'<p><strong>1.</strong> Top bırakıldığı için ilk hızı sıfır.</p><p><strong>2.</strong> h = ½·g·t² yazarız.</p><p><strong>3.</strong> 20 = ½·10·t², yani t² = 4.</p><p><strong>Cevap: 2 saniye</strong></p>',
+summary:'<ul><li>Serbest düşmede ilk hız sıfırdır.</li><li>Yol, zamanın karesiyle artar: h = ½·g·t²</li><li>Hız zamanla doğru orantılı artar: v = g·t</li><li>Hava direnci yoksa kütle sonucu değiştirmez.</li></ul>',
+cards:'<p><strong>Ön:</strong> Serbest düşmede yol formülü?</p><p><strong>Arka:</strong> h = ½·g·t²</p><hr><p><strong>Ön:</strong> 2 saniye düşen topun hızı? (g = 10)</p><p><strong>Arka:</strong> 20 m/s</p>',
+quiz:'<p><strong>Yükseklik 4 katına çıkarsa düşme süresi kaç katına çıkar?</strong></p><ol type="A"><li>2</li><li>4</li><li>8</li><li>16</li></ol><p style="margin-top:8px">Doğru: A. Süre, yüksekliğin kareköküyle artar.</p>'}:{
+solve:'<p><strong>1.</strong> The ball is dropped, so its starting speed is zero.</p><p><strong>2.</strong> Use h = ½·g·t².</p><p><strong>3.</strong> 20 = ½·10·t², so t² = 4.</p><p><strong>Answer: 2 seconds</strong></p>',
+summary:'<ul><li>In free fall the starting speed is zero.</li><li>Distance grows with time squared: h = ½·g·t²</li><li>Speed grows steadily: v = g·t</li><li>Without air resistance, mass makes no difference.</li></ul>',
+cards:'<p><strong>Front:</strong> Distance formula in free fall?</p><p><strong>Back:</strong> h = ½·g·t²</p><hr><p><strong>Front:</strong> Speed after falling for 2 s? (g = 10)</p><p><strong>Back:</strong> 20 m/s</p>',
+quiz:'<p><strong>If the height is 4 times greater, the fall takes how many times longer?</strong></p><ol type="A"><li>2</li><li>4</li><li>8</li><li>16</li></ol><p style="margin-top:8px">Correct: A. Time grows with the square root of height.</p>'};
+const o=r.querySelector('[data-out]'),B=r.querySelectorAll('[data-t]');o.innerHTML=X.solve;B.forEach(b=>b.onclick=()=>{B.forEach(x=>x.setAttribute('aria-pressed',x===b));o.innerHTML=X[b.dataset.t]})});
